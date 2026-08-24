@@ -1,0 +1,7 @@
+{
+  "id": "outbreak",
+  "label": "Disease Outbreak",
+  "relevant_admission_demand_multiplier": 1.40,
+  "duration_hours": 168,
+  "notes": "Multi-day sustained admission increase"
+}

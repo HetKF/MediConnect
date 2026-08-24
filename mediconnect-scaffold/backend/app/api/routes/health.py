@@ -1,0 +1,5 @@
+from fastapi import APIRouter
+
+router = APIRouter(prefix="/health", tags=["health"])
+
+# TODO: implement health endpoints

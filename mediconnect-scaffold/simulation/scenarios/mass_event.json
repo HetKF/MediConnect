@@ -1,0 +1,7 @@
+{
+  "id": "mass_event",
+  "label": "Large Public Event",
+  "emergency_demand_multiplier": 1.25,
+  "duration_hours": 12,
+  "notes": "Temporary localized demand spike"
+}

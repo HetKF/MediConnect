@@ -1,0 +1,7 @@
+{
+  "id": "accident_surge",
+  "label": "Road Accident Surge",
+  "emergency_demand_multiplier": 1.30,
+  "duration_hours": 6,
+  "notes": "Sudden localized emergency demand spike"
+}
