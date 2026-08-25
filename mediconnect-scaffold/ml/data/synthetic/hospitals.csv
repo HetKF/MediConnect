@@ -1,0 +1,14 @@
+id,name,region_id,total_beds,occupied_beds,icu_beds,icu_occupied,ventilators_total,ventilators_available,oxygen_level_pct,staff_available_pct,ambulances_available
+reg_pune_central_h1,City General Hospital - Pune Central,reg_pune_central,108,44,33,17,12,3,61.1,64.1,8
+reg_pune_central_h2,St. Mary's Medical Center - Pune Central,reg_pune_central,102,77,23,7,5,0,64.6,80.2,0
+reg_pune_central_h3,Sanjeevani Hospital - Pune Central,reg_pune_central,223,114,32,29,18,7,74.8,71.1,0
+reg_pune_central_h4,Government Civil Hospital - Pune Central,reg_pune_central,274,149,32,22,15,8,61.8,98.3,5
+reg_pune_east_h1,City General Hospital - Pune East,reg_pune_east,103,65,13,8,16,8,90.5,89.2,8
+reg_pune_east_h2,St. Mary's Medical Center - Pune East,reg_pune_east,111,103,22,8,14,13,82.7,95.4,5
+reg_mumbai_south_h1,City General Hospital - Mumbai South,reg_mumbai_south,129,59,11,6,14,1,92.6,94.7,6
+reg_mumbai_south_h2,St. Mary's Medical Center - Mumbai South,reg_mumbai_south,151,118,30,20,10,5,70.6,86.8,1
+reg_mumbai_south_h3,Sanjeevani Hospital - Mumbai South,reg_mumbai_south,235,137,27,15,10,7,71.7,99.6,8
+reg_mumbai_south_h4,Government Civil Hospital - Mumbai South,reg_mumbai_south,136,95,36,34,6,1,91.2,92.2,6
+reg_nagpur_h1,City General Hospital - Nagpur,reg_nagpur,96,51,39,29,15,6,83.8,75.8,7
+reg_nagpur_h2,St. Mary's Medical Center - Nagpur,reg_nagpur,116,79,14,7,13,11,80.7,95.9,6
+reg_nagpur_h3,Sanjeevani Hospital - Nagpur,reg_nagpur,172,96,14,12,20,2,88.3,94.4,2

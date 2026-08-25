@@ -1,3 +1,5 @@
+import Dashboard from './pages/Dashboard';
+
 export default function App() {
-  return <div>MediConnect — Government Command Center (TODO)</div>;
+  return <Dashboard />;
 }
